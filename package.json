@@ -1,0 +1,17 @@
+{
+  "name": "entra-client-app",
+  "version": "1.0.0",
+  "description": "Node.js app with Microsoft Entra client credentials flow",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^2.6.6",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["azure", "entra", "msal", "client-credentials"],
+  "author": "",
+  "license": "MIT"
+}
